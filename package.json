@@ -1,6 +1,10 @@
 {
   "name": "appid-lister",
   "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JDLKMR/Decky-AppID-Lister.git"
+  },
   "description": "Lists the Steam App IDs of installed games in the Decky plugin menu.",
   "type": "module",
   "scripts": {
